@@ -4,6 +4,8 @@ Jeffery Kline
 
 **Status: version 0.1.0 admitted 4 December 2026.** Independent expert review is pending. [Tagged release](https://github.com/jeff-kline/hadamard-dyadic-exponent/releases/tag/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24842654) · [All versions](https://doi.org/10.5281/zenodo.24842653) · [Admission record](ADMISSION.md)
 
+**Superseded bound.** A later paper by the same author proves the stronger bound $t\le\exp(O(\sqrt{\log\log m}))$ with an elementary construction that does not use this paper's method. The result here remains correct. [Repository](https://github.com/jeff-kline/hadamard-subpower-doublings) · [DOI 10.5281/zenodo.24846998](https://doi.org/10.5281/zenodo.24846998)
+
 The Hadamard conjecture would give a real Hadamard matrix of order $4m$ for every odd positive integer $m$. It is known that some order $2^t m$ works. How large must $t$ be? In a recent preprint, Mark showed that $t=O(\log m/\log\log m)$ suffices for every sufficiently large odd $m$. We prove that $t=O(\sqrt{\log m/\log\log m})$ suffices.
 
 Mark writes $(m-1)/2$ as a sum of Golay lengths and pays two doublings per term. We use dyadically scaled lengths of quadruples of complementary sign sequences. A product of Craigen, Holzmann and Kharaghani, in the recursive form used by Du and Jiang, lets one quadruple carry many factors. We choose those factors by successive approximation. Subtracting one term from a large $L$-bit remainder either finishes the sum or reduces its bit length by at least a constant times $\sqrt{L\log L}$. The final construction costs four doublings per term.
