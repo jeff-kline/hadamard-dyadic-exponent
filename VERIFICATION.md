@@ -9,4 +9,7 @@ Run `make paper` twice to produce the five-page paper, and `make verify` for the
 
 The uniform rate, gap conclusion and restricted counting bounds use the mathematical proofs. The finite test sizes do not identify an asymptotic crossover. The formalization is outside this release.
 
-Reading copy SHA-256: `a3d1b1b29082fded186916901a51f814d6b360927c81c33f1ffdd37dac144f1d`.
+| Paper PDF | SHA-256 |
+|---|---|
+| [Archived v0.1.0](https://doi.org/10.5281/zenodo.24842654) | `a3d1b1b29082fded186916901a51f814d6b360927c81c33f1ffdd37dac144f1d` |
+| [Default-branch reading copy with the DOI in its title block](paper/main.pdf) | `11c69cb915a4018479c2cce40487c7e5c94d739a9b818a89f76ed4240598c686` |

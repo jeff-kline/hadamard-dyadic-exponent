@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Version 0.1.0 release candidate, 4 December 2026.** Independent expert review is pending.
+**Status: version 0.1.0 admitted 4 December 2026.** Independent expert review is pending. [Tagged release](https://github.com/jeff-kline/hadamard-dyadic-exponent/releases/tag/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24842654) · [All versions](https://doi.org/10.5281/zenodo.24842653) · [Admission record](ADMISSION.md)
 
 The Hadamard conjecture would give a real Hadamard matrix of order $4m$ for every odd positive integer $m$. It is known that some order $2^t m$ works. How large must $t$ be? In a recent preprint, Mark showed that $t=O(\log m/\log\log m)$ suffices for every sufficiently large odd $m$. We prove that $t=O(\sqrt{\log m/\log\log m})$ suffices.
 
@@ -29,3 +29,7 @@ Mark proved the previous uniform exponent in Theorem 4.2 and identified the limi
 Run `make paper` to build the reading copy and `make verify` to check the finite constructions. The proof establishes an asymptotic result. A useful finite crossover and a uniform constant bound for the number of doublings remain open.
 
 The [review record](audit/review.md) identifies the role of AI, the internal proof checks and their scope. [Admission status](ADMISSION.md) · [Corrections](CORRECTIONS.md) · [Citation metadata](CITATION.cff)
+
+## Citation
+
+Jeffery Kline (2026). *Hadamard orders $2^t m$ with $t=O(\sqrt{\log m/\log\log m})$*. Version 0.1.0. Zenodo. [doi:10.5281/zenodo.24842654](https://doi.org/10.5281/zenodo.24842654)

@@ -3,6 +3,8 @@ message: "Please cite the paper and its supplementary verification materials."
 title: "Hadamard orders 2^t m with t = O(sqrt(log m/log log m))"
 type: software
 version: 0.1.0
+doi: "10.5281/zenodo.24842654"
+date-released: 2026-12-04
 authors:
   - family-names: Kline
     given-names: Jeffery
