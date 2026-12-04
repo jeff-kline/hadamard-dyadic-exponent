@@ -1,0 +1,4 @@
+Exact complementary binary quadruple at length 144
+Exact complementary binary quadruple at length 5760
+Exact complementary binary quadruple at length 967680
+One-sign negative control detected.

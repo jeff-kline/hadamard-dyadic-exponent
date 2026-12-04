@@ -1,0 +1,2 @@
+Full binary quadruples verified at every positive lag for lengths 96 and 1536.
+Exact sums verified for 4096 consecutive and 48 larger inputs, including factors divisible by 5.

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the paper and its supplementary verification materials."
+title: "Hadamard orders 2^t m with t = O(sqrt(log m/log log m))"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Kline
+    given-names: Jeffery
+repository-code: "https://github.com/jeff-kline/hadamard-dyadic-exponent"
+license: GPL-3.0-only
